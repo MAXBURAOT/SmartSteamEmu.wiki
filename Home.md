@@ -4,10 +4,12 @@ Description:
 This is a steam client emulator which enables you to play steam games without STEAM client and play online games or lobby enabled-games on LAN without any internet connection or online.
 
 This emulator initially intended only for Age of Empires II HD to enable lobby features without depending on STEAM. Now the emulator has been updated and can be used with other steam's game.
+![](http://i.imgur.com/f8dqeqk.png)
 
-http://i.imgur.com/f8dqeqk.png
-http://i.imgur.com/PF3pgln.gif
-http://i.imgur.com/uInAPFJ.png
+![](http://i.imgur.com/PF3pgln.gif)
+
+![](http://i.imgur.com/uInAPFJ.png)
+
 
 Features:
 - Run steam game without steam
